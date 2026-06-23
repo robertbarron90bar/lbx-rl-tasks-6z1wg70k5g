@@ -1,4 +1,4 @@
-# Structural Truss Design Task
+# Structural Truss Design a Task
 
 ## Problem
 Design a minimum-weight 2D steel truss bridge spanning 20 m with 3 m height.
