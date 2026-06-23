@@ -1,0 +1,7 @@
+{
+  "task_id": "structural-truss-design-001",
+  "domain": "structural_analysis",
+  "task_type": "structural_engineering",
+  "difficulty": "medium",
+  "description": "Design a minimum-weight 2D steel truss bridge satisfying stress, deflection, buckling, slenderness, and robustness constraints under multiple load cases"
+}

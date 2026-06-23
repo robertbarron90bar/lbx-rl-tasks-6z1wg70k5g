@@ -1,0 +1,12 @@
+{
+  "areas_mm2": [
+    0,
+    500,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000
+  ],
+  "description": "Hollow structural sections (HSS). Moment of inertia I = A\u00b2 / 2 mm\u2074 (thin-walled tube approximation). 0 = member absent."
+}

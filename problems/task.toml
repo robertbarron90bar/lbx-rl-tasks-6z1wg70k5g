@@ -1,0 +1,27 @@
+[task]
+name = "structural-truss-design"
+description = "Design a minimum-weight 2D steel truss bridge satisfying stress, deflection, buckling, slenderness, and robustness constraints under multiple load cases."
+
+[environment]
+cpu = 2
+memory = "4G"
+storage = "10G"
+internet = false
+
+[difficulty]
+task_type = "structural_engineering"
+domain = "structural_analysis"
+reward_type = "multi_deterministic_rubrics"
+
+[[outputs]]
+path = "/tmp/output/design.json"
+required = true
+description = "Truss bridge design with member cross-sectional areas"
+
+[ground_truth]
+score_epsilon = 0.001
+in_container = true
+render_command = "bash solution/render.sh"
+render_outputs = [
+  { path = "/tmp/output/rendering.svg", required = true, description = "1280x720 reviewer SVG of the oracle truss design" },
+]

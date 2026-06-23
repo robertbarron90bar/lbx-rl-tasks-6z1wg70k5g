@@ -1,0 +1,260 @@
+{
+  "nodes": {
+    "0": {
+      "x": 0.0,
+      "y": 0.0,
+      "constraint": "pin"
+    },
+    "1": {
+      "x": 4.0,
+      "y": 0.0,
+      "constraint": "free"
+    },
+    "2": {
+      "x": 8.0,
+      "y": 0.0,
+      "constraint": "free"
+    },
+    "3": {
+      "x": 12.0,
+      "y": 0.0,
+      "constraint": "free"
+    },
+    "4": {
+      "x": 16.0,
+      "y": 0.0,
+      "constraint": "free"
+    },
+    "5": {
+      "x": 20.0,
+      "y": 0.0,
+      "constraint": "roller"
+    },
+    "6": {
+      "x": 0.0,
+      "y": 3.0,
+      "constraint": "free"
+    },
+    "7": {
+      "x": 4.0,
+      "y": 3.0,
+      "constraint": "free"
+    },
+    "8": {
+      "x": 8.0,
+      "y": 3.0,
+      "constraint": "free"
+    },
+    "9": {
+      "x": 12.0,
+      "y": 3.0,
+      "constraint": "free"
+    },
+    "10": {
+      "x": 16.0,
+      "y": 3.0,
+      "constraint": "free"
+    },
+    "11": {
+      "x": 20.0,
+      "y": 3.0,
+      "constraint": "free"
+    }
+  },
+  "members": [
+    {
+      "id": "B0",
+      "nodes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "B1",
+      "nodes": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "B2",
+      "nodes": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "B3",
+      "nodes": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "B4",
+      "nodes": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "T0",
+      "nodes": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "T1",
+      "nodes": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "T2",
+      "nodes": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "T3",
+      "nodes": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "T4",
+      "nodes": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "V0",
+      "nodes": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": "V1",
+      "nodes": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "V2",
+      "nodes": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": "V3",
+      "nodes": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "V4",
+      "nodes": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "V5",
+      "nodes": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": "D0",
+      "nodes": [
+        0,
+        7
+      ]
+    },
+    {
+      "id": "D1",
+      "nodes": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "D2",
+      "nodes": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "D3",
+      "nodes": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "D4",
+      "nodes": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": "D5",
+      "nodes": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "D6",
+      "nodes": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "D7",
+      "nodes": [
+        4,
+        9
+      ]
+    },
+    {
+      "id": "D8",
+      "nodes": [
+        4,
+        11
+      ]
+    },
+    {
+      "id": "D9",
+      "nodes": [
+        5,
+        10
+      ]
+    }
+  ],
+  "material": {
+    "E": 200000,
+    "density": 7850,
+    "yield_stress": 250,
+    "safety_factor": 1.5
+  },
+  "constraints": {
+    "max_deflection_public_mm": 55.6,
+    "max_deflection_hidden_mm": 50.0,
+    "max_slenderness": 300,
+    "min_frequency_metric": 2.0
+  }
+}
